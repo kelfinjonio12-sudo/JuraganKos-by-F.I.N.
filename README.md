@@ -27,7 +27,7 @@ This project was developed as a fulfillment of the **Cloud Computing** course as
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/username-kamu/juragankos.git](https://github.com/username-kamu/juragankos.git)
+   git clone [https://github.com/kelfinjonio12-sudo/juragankos.git](https://github.com/kelfinjonio12-sudo/juragankos.git)
    
 2. Navigate to the project directory:
    ```bash
